@@ -21,7 +21,6 @@ Currently exploring full-stack development, machine learning, data-driven applic
 ![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=5FAFA6)
 ![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=5FAFA6)
 ![Express](https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=5FAFA6)
-![Flask](https://img.shields.io/badge/Flask-0D1117?style=flat-square&logo=flask&logoColor=5FAFA6)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=5FAFA6)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=5FAFA6)
 ![Supabase](https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=5FAFA6)
